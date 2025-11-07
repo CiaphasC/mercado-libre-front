@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Mercado Libre Brand Colors */
+    --ml-yellow: 52 100% 50%;
+    --ml-blue: 230 51% 20%;
+    --ml-blue-light: 230 51% 35%;
+    
+    --background: 0 0% 98%;
+    --foreground: 230 51% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 230 51% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 51% 20%;
+
+    --primary: 52 100% 50%;
+    --primary-foreground: 230 51% 20%;
+
+    --secondary: 230 51% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 230 20% 50%;
+
+    --accent: 52 100% 95%;
+    --accent-foreground: 230 51% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 52 100% 50%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --radius: 0.375rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

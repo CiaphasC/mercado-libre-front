@@ -1,0 +1,82 @@
+[
+  {
+    "id": "SAMSUNG",
+    "name": "Samsung",
+    "fullName": "Tienda oficial Samsung",
+    "logo": "/src/assets/samsung-store-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial de Samsung",
+    "rating": 4.8,
+    "productsCount": 1245
+  },
+  {
+    "id": "COOLBOX",
+    "name": "Coolbox",
+    "fullName": "Tienda oficial Coolbox",
+    "logo": "/src/assets/coolbox-store-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial Coolbox Perú",
+    "rating": 4.6,
+    "productsCount": 856
+  },
+  {
+    "id": "EFE",
+    "name": "Efe",
+    "fullName": "Tienda oficial Efe",
+    "logo": "/src/assets/efe-store-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial Efe",
+    "rating": 4.7,
+    "productsCount": 523
+  },
+  {
+    "id": "SADOT",
+    "name": "Sadot",
+    "fullName": "Tienda oficial Sadot",
+    "logo": "/src/assets/sadot-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial Sadot",
+    "rating": 4.5,
+    "productsCount": 342
+  },
+  {
+    "id": "WONG",
+    "name": "Wong",
+    "fullName": "Tienda oficial Wong",
+    "logo": "/src/assets/wong-store-logo.png",
+    "isVerified": true,
+    "description": "Supermercados Wong - Electrónica",
+    "rating": 4.7,
+    "productsCount": 678
+  },
+  {
+    "id": "OXXO",
+    "name": "Oxxo",
+    "fullName": "Tienda oficial Oxxo",
+    "logo": "/src/assets/oxxo-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial Oxxo",
+    "rating": 4.4,
+    "productsCount": 234
+  },
+  {
+    "id": "7ELEVEN",
+    "name": "7-Eleven",
+    "fullName": "Tienda oficial 7-Eleven",
+    "logo": "/src/assets/7eleven-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial 7-Eleven",
+    "rating": 4.5,
+    "productsCount": 189
+  },
+  {
+    "id": "CIRCLEK",
+    "name": "Circle K",
+    "fullName": "Tienda oficial Circle K",
+    "logo": "/src/assets/circlek-logo.png",
+    "isVerified": true,
+    "description": "Tienda oficial Circle K",
+    "rating": 4.3,
+    "productsCount": 145
+  }
+]
